@@ -1,0 +1,72 @@
+# ---------------------------
+# Python / ADK / Local Project
+# ---------------------------
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Local environment files
+*.env
+*.env.*
+.env.local
+.env.development
+.env.production
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# SQLite DB (persistent memory) – ignore this in version control
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+log/
+
+# Local config backups
+*.bak
+*.tmp
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# ADK or cache files
+.adk/
+.cache/
+*.spec
+
+# User-specific settings (VSCode / PyCharm)
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Ignore Google API keys (safety)
+GOOGLE_API_KEY
+google_api_key.txt
+
+# Ignore temporary debug output
+debug_output.txt
+temp/
